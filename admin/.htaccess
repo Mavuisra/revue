@@ -1,0 +1,73 @@
+RewriteEngine On
+
+# Redirection des URLs propres pour l'administration
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Dashboard principal
+RewriteRule ^tableau-de-bord/?$ dashboard.php [L]
+
+# Gestion des articles
+RewriteRule ^articles/?$ manage_articles.php [L]
+RewriteRule ^publier-article/?$ publish_articles.php [L]
+RewriteRule ^voir-article/([0-9]+)/?$ view_article.php?id=$1 [L]
+RewriteRule ^modifier-article/([0-9]+)/?$ edit_article.php?id=$1 [L]
+RewriteRule ^telecharger-article/([0-9]+)/?$ download_article.php?id=$1 [L]
+RewriteRule ^exporter-articles/?$ export_articles.php [L]
+
+# Gestion des messages
+RewriteRule ^messages/?$ messages.php [L]
+RewriteRule ^messages\?.*$ messages.php [L]
+RewriteRule ^voir-message/([0-9]+)/?$ view_message.php?id=$1 [L]
+RewriteRule ^repondre-message/([0-9]+)/?$ reply_message.php?id=$1 [L]
+RewriteRule ^telecharger-piece-jointe/([0-9]+)/?$ download_attachment.php?id=$1 [L]
+
+# Gestion du blog
+RewriteRule ^blog/?$ manage_blog.php [L]
+
+# Gestion des événements
+RewriteRule ^evenements/?$ manage_events.php [L]
+
+# Newsletter
+RewriteRule ^newsletter/?$ newsletter.php [L]
+
+# DOAJ
+RewriteRule ^doaj/?$ doaj_management.php [L]
+
+# Gestion des utilisateurs
+RewriteRule ^utilisateurs/?$ manage_users.php [L]
+
+# Gestion des commentaires
+RewriteRule ^commentaires/?$ manage_comments.php [L]
+
+# Crossref
+RewriteRule ^soumettre-crossref/?$ submit_existing_articles_to_crossref.php [L]
+RewriteRule ^surveillance-crossref/?$ monitor_crossref_status.php [L]
+RewriteRule ^configurer-crossref/?$ setup_crossref_table.php [L]
+
+# Mise à jour des dates de publication
+RewriteRule ^mise-a-jour-dates/?$ update_dates_dashboard.php [L]
+
+# Paramètres
+RewriteRule ^parametres/?$ settings.php [L]
+
+# Connexion/Déconnexion
+RewriteRule ^connexion/?$ login.php [L]
+RewriteRule ^deconnexion/?$ logout.php [L]
+
+# Sécurité - Empêcher l'accès direct aux fichiers PHP sensibles
+<Files "*.php">
+    Order Allow,Deny
+    Allow from all
+</Files>
+
+# Protection des fichiers de configuration
+<Files "config.php">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+# Headers de sécurité
+Header always set X-Content-Type-Options nosniff
+Header always set X-Frame-Options DENY
+Header always set X-XSS-Protection "1; mode=block" 

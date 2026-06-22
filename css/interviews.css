@@ -1,0 +1,157 @@
+/* Styles pour la page des interviews et lives */
+
+/* Style des cartes */
+.interview-card,
+.live-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.interview-card:hover,
+.live-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Style des titres */
+.interview-title,
+.live-title {
+    color: var(--primary-color, #009d3d);
+    font-weight: 600;
+    margin-top: 1rem;
+}
+
+/* Style des dates */
+.interview-date,
+.live-date {
+    font-size: 0.9rem;
+    color: var(--text-muted, #6c757d);
+}
+
+/* Style des descriptions */
+.interview-description,
+.live-description {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-top: 0.5rem;
+}
+
+/* Style du tableau des prochains lives */
+.upcoming-lives-table {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.upcoming-lives-table th {
+    background-color: var(--primary-color, #009d3d);
+    color: white;
+    font-weight: 500;
+    padding: 1rem;
+}
+
+.upcoming-lives-table td {
+    padding: 1rem;
+    vertical-align: middle;
+}
+
+/* Style du bouton de rappel */
+.reminder-btn {
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.reminder-btn:hover {
+    transform: scale(1.05);
+}
+
+/* Style des badges pour les statuts */
+.status-badge {
+    padding: 0.35rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.status-upcoming {
+    background-color: #e3f2fd;
+    color: #1976d2;
+}
+
+.status-live {
+    background-color: #fce4ec;
+    color: #c2185b;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.7;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .interview-card,
+    .live-card {
+        margin-bottom: 1.5rem;
+    }
+
+    .upcoming-lives-table {
+        font-size: 0.9rem;
+    }
+
+    .reminder-btn {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* Mode sombre */
+[data-theme="dark"] {
+    .interview-card,
+    .live-card,
+    .upcoming-lives-table {
+        background-color: var(--bg-dark, #1a1a1a);
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    }
+
+    .interview-title,
+    .live-title {
+        color: var(--primary-light, #00c853);
+    }
+
+    .interview-date,
+    .live-date {
+        color: var(--text-muted-light, #a0a0a0);
+    }
+
+    .upcoming-lives-table th {
+        background-color: var(--primary-dark, #008033);
+    }
+
+    .upcoming-lives-table td {
+        color: var(--text-light, #ffffff);
+    }
+
+    .status-upcoming {
+        background-color: #1a237e;
+        color: #90caf9;
+    }
+
+    .status-live {
+        background-color: #880e4f;
+        color: #f48fb1;
+    }
+} 

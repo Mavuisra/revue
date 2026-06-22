@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<doi_batch xmlns="http://www.crossref.org/schema/4.4.2" version="4.4.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1" xsi:schemaLocation="http://www.crossref.org/schema/4.4.2 http://www.crossref.org/schema/deposit/crossref4.4.2.xsd">
+  <head>
+    <doi_batch_id>congoafrique_test_correction_1751543659_20250703135419</doi_batch_id>
+    <timestamp>20250703135419000</timestamp>
+    <depositor>
+      <depositor_name>luyeyejosue@gmail.com/cspe</depositor_name>
+      <email_address>luyeyejosue@gmail.com</email_address>
+    </depositor>
+    <registrant>Congo-Afrique</registrant>
+  </head>
+  <body xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1">
+    <journal xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1">
+      <journal_metadata>
+        <full_title>Congo-Afrique</full_title>
+        <abbrev_title>CA</abbrev_title>
+        <issn media_type="print">1234-5678</issn>
+      </journal_metadata>
+      <journal_issue>
+        <publication_date media_type="print">
+          <year>2025</year>
+        </publication_date>
+        <journal_volume>
+          <volume>64</volume>
+        </journal_volume>
+        <issue>592</issue>
+      </journal_issue>
+      <journal_article xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1" publication_type="full_text" xml:lang="fr">
+        <titles>
+          <title>Test Correction Journal Issue</title>
+        </titles>
+        <contributors>
+          <person_name sequence="first" contributor_role="author">
+            <given_name>Josué</given_name>
+            <surname>Luye</surname>
+            <ORCID>https://orcid.org/0000-0000-0000-0001</ORCID>
+            <affiliations>
+              <institution>
+                <institution_name>Université de Kinshasa</institution_name>
+              </institution>
+            </affiliations>
+          </person_name>
+        </contributors>
+        <jats:abstract xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1" xml:lang="fr">
+          <jats:p><![CDATA[Test de correction pour journal_issue]]></jats:p>
+        </jats:abstract>
+        <publication_date media_type="print">
+          <month>01</month>
+          <day>15</day>
+          <year>2025</year>
+        </publication_date>
+        <pages>
+          <first_page>119</first_page>
+          <last_page>138</last_page>
+        </pages>
+        <doi_data>
+          <doi>10.64065/congoafrique.2025.correction672</doi>
+          <resource>https://congoafrique.cd/test</resource>
+        </doi_data>
+      </journal_article>
+    </journal>
+  </body>
+</doi_batch>

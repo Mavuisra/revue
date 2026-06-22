@@ -1,0 +1,99 @@
+# Sitemap
+Sitemap: https://congoafrique.cd/sitemap.xml
+
+# User-agent pour tous les robots
+User-agent: *
+Crawl-delay: 10
+
+# Autoriser l'accès aux pages publiques et académiques
+Allow: /
+Allow: /archives
+Allow: /a-propos
+Allow: /contact
+Allow: /article
+Allow: /blog
+Allow: /evenements
+Allow: /recherche
+Allow: /categories
+Allow: /numeros
+Allow: /revue-scientifique
+Allow: /protocole-redaction
+Allow: /soumettre-article
+
+# Autoriser l'accès aux ressources académiques
+Allow: /pdf/
+Allow: /articles/
+Allow: /publications/
+Allow: /journals/
+Allow: /research/
+Allow: /scholar/
+
+# Protéger les zones sensibles
+Disallow: /admin/
+Disallow: /includes/
+Disallow: /config/
+Disallow: /uploads/
+Disallow: /membre/checkout
+Disallow: /membre/paiement
+Disallow: /membre/profil
+Disallow: /membre/parametres
+Disallow: /membre/connexion
+Disallow: /membre/inscription
+Disallow: /membre/mot-de-passe-oublie
+Disallow: /membre/telecharger-article
+Disallow: /private/
+Disallow: /temp/
+Disallow: /cache/
+Disallow: /logs/
+Disallow: /backup/
+
+# Règles spécifiques pour Google Scholar
+User-agent: Googlebot
+Allow: /pdf/
+Allow: /articles/
+Allow: /publications/
+Allow: /journals/
+Allow: /research/
+Allow: /scholar/
+Crawl-delay: 5
+
+# Règles spécifiques pour Google Scholar
+User-agent: Googlebot-Image
+Allow: /images/articles/
+Allow: /images/covers/
+Allow: /images/authors/
+Disallow: /images/private/
+Disallow: /images/temp/
+
+# Règles spécifiques pour les robots d'archives
+User-agent: ia_archiver
+Allow: /archives
+Allow: /article
+Allow: /pdf/
+Crawl-delay: 15
+
+# Règles spécifiques pour les robots de recherche académique
+User-agent: Googlebot-Scholar
+Allow: /pdf/
+Allow: /articles/
+Allow: /publications/
+Allow: /journals/
+Allow: /research/
+Allow: /scholar/
+Crawl-delay: 5
+
+# Règles pour les robots malveillants
+User-agent: MJ12bot
+Disallow: /
+User-agent: AhrefsBot
+Disallow: /
+User-agent: SemrushBot
+Disallow: /
+User-agent: DotBot
+Disallow: /
+User-agent: MegaIndex
+Disallow: /
+
+# Paramètres de visite
+Visit-time: 0600-2300
+Request-rate: 1/10 

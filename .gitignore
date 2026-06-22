@@ -1,0 +1,61 @@
+# Fichier d'environnement contenant les secrets
+# NE JAMAIS VERSIONNER CE FICHIER !
+.env
+config/smtp.local.php
+config/google_config.local.php
+
+# Dépendances Composer
+# Celles-ci doivent être installées via 'composer install' sur chaque environnement
+/vendor/
+
+# Fichiers de log
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Fichiers de cache (adaptez si votre application utilise d'autres chemins)
+/storage/framework/
+/storage/logs/
+/bootstrap/cache/
+cache/
+tmp/
+
+# Fichiers spécifiques aux IDE / Éditeurs
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Fichiers spécifiques aux OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Fichiers d'upload utilisateur
+/uploads/
+/private/
+
+# Assets temporaires IDE
+/assets/c__Users_*/
+
+# Dépendances Node.js (si vous utilisez npm/yarn pour le frontend)
+/node_modules/
+
+# Fichiers de build frontend (si applicable)
+/public/build/
+/public/hot
+/public/storage -> ../storage/app/public # Ignore le lien symbolique, pas le contenu
+
+# Tests PHPUnit (si vous stockez les résultats)
+/tests/coverage/
+/tests/_output/
+
+# Autres
+.phpunit.result.cache
+Homestead.yaml
+Homestead.json
+npm-debug.log
+yarn-error.log
+/.fleet

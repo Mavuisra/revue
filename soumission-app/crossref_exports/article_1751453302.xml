@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<doi_batch xmlns="http://www.crossref.org/schema/4.4.2" version="4.4.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1" xsi:schemaLocation="http://www.crossref.org/schema/4.4.2 http://www.crossref.org/schema/deposit/crossref4.4.2.xsd">
+  <head>
+    <doi_batch_id>congoafrique_1751453302_20250702124822</doi_batch_id>
+    <timestamp>20250702124822000</timestamp>
+    <depositor>
+      <depositor_name>luyeyejosue@gmail.com:cspe</depositor_name>
+      <email_address>luyeyejosue@gmail.com</email_address>
+    </depositor>
+    <registrant>WEB-FORM</registrant>
+  </head>
+  <body xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1">
+    <journal xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1">
+      <journal_metadata>
+        <full_title>Congo-Afrique</full_title>
+        <abbrev_title>CA</abbrev_title>
+        <doi_data>
+          <doi>10.64065/congoafrique.2025.187</doi>
+          <resource>https://congoafrique.cd/article/298</resource>
+        </doi_data>
+      </journal_metadata>
+      <journal_issue>
+        <publication_date media_type="print">
+          <month>04</month>
+          <day>02</day>
+          <year>2022</year>
+        </publication_date>
+        <publication_date media_type="online">
+          <month>07</month>
+          <day>02</day>
+          <year>2025</year>
+        </publication_date>
+        <journal_volume>
+          <volume>62</volume>
+        </journal_volume>
+        <issue>564</issue>
+      </journal_issue>
+      <!-- ============== -->
+      <journal_article xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1" publication_type="full_text">
+        <titles>
+          <title>Afrique-Actualités</title>
+        </titles>
+        <contributors>
+          <organization sequence="first" contributor_role="author">Historien.&#13;
+Professeur ordinaire/&#13;
+Université de&#13;
+Kinshasa, Faculté&#13;
+des Lettres et&#13;
+Sciences Humaines.&#13;
+Membre du Conseil&#13;
+de Rédaction de&#13;
+Congo-Afrique.</organization>
+          <person_name sequence="first" contributor_role="author">
+            <given_name>Noël OBOTELA RASHIDI</given_name>
+            <surname>RASHIDI</surname>
+            <affiliation>Historien.&#13;
+Professeur ordinaire/&#13;
+Université de&#13;
+Kinshasa, Faculté&#13;
+des Lettres et&#13;
+Sciences Humaines.&#13;
+Membre du Conseil&#13;
+de Rédaction de&#13;
+Congo-Afrique.</affiliation>
+          </person_name>
+        </contributors>
+        <jats:abstract xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1" xml:lang="fr">
+          <jats:p>Du 2 au 5 juillet 2022, il est prévu que le Pape&#13;
+François soit en RD Congo. Sa venue a été&#13;
+annoncée, le 3 mars 2022, devant la presse par le&#13;
+Nonce Apostolique, Mgr Ettore Galestrero, en présence&#13;
+du Premier Ministre Sama Lukonde, du Cardinal&#13;
+Fridolin Ambongo, du Président de la CENCO, Mgr&#13;
+Utembi, du Chapelain du Pape, Mgr Donatien N’shole,&#13;
+et des évêques venus de toutes les Provinces de la RD&#13;
+Congo.</jats:p>
+        </jats:abstract>
+        <publication_date media_type="print">
+          <month>04</month>
+          <day>02</day>
+          <year>2022</year>
+        </publication_date>
+        <publication_date media_type="online">
+          <month>07</month>
+          <day>02</day>
+          <year>2025</year>
+        </publication_date>
+        <pages>
+          <first_page>443</first_page>
+          <last_page>445</last_page>
+        </pages>
+        <ai:program xmlns:ai="http://www.crossref.org/AccessIndicators.xsd" name="AccessIndicators">
+          <ai:license_ref applies_to="vor">all-rights-reserved</ai:license_ref>
+        </ai:program>
+        <doi_data>
+          <doi>10.64065/congoafrique.2025.187001</doi>
+          <resource>https://congoafrique.cd/article/298</resource>
+        </doi_data>
+      </journal_article>
+    </journal>
+  </body>
+</doi_batch>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<doi_batch xmlns="http://www.crossref.org/schema/4.4.2" version="4.4.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1" xsi:schemaLocation="http://www.crossref.org/schema/4.4.2 http://www.crossref.org/schema/deposit/crossref4.4.2.xsd">
+  <head>
+    <doi_batch_id>congoafrique_1_20250618143906</doi_batch_id>
+    <timestamp>20250618143906000</timestamp>
+    <depositor>
+      <depositor_name>luyeyejosue@gmail.com/cspe</depositor_name>
+      <email_address>luyeyejosue@gmail.com</email_address>
+    </depositor>
+    <registrant>Congo-Afrique</registrant>
+  </head>
+  <body xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1">
+    <journal xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1">
+      <journal_metadata>
+        <full_title>Congo-Afrique</full_title>
+        <abbrev_title>CA</abbrev_title>
+        <issn media_type="print">1819-1010</issn>
+      </journal_metadata>
+      <journal_issue>
+        <publication_date media_type="print">
+          <month>06</month>
+          <day>18</day>
+          <year>2025</year>
+        </publication_date>
+        <journal_volume>
+          <volume>64</volume>
+        </journal_volume>
+        <issue>592</issue>
+      </journal_issue>
+      <journal_article xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1" publication_type="full_text" xml:lang="fr">
+        <titles>
+          <title>LE MANDAT QUINQUENNAL CONSTITUERAIT-IL EN SOI UN OBSTACLE MAJEUR A LA REALISATION DU PROGRAMME D'UN PRESIDENT DE LA REPUBLIQUE EN RD CONGO ?</title>
+        </titles>
+        <contributors>
+          <person_name sequence="first" contributor_role="author">
+            <given_name>sarah</given_name>
+            <surname>Isaka</surname>
+            <affiliations>
+              <institution>
+                <institution_name>Chercheur en littératures francophones. Directeur du CEPAS et Rédacteur en Chef de Congo-Afrique.</institution_name>
+              </institution>
+            </affiliations>
+          </person_name>
+          <person_name sequence="additional" contributor_role="author">
+            <given_name>sarah</given_name>
+            <surname>Isaka</surname>
+            <affiliations>
+              <institution>
+                <institution_name>Sociologue, Chercheur au Laboratoire d’anthropologie contemporaine et de développement et Professeur associé à l’Université pédagogique nationale</institution_name>
+              </institution>
+            </affiliations>
+          </person_name>
+        </contributors>
+        <jats:abstract xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1" xml:lang="fr">
+          <jats:p><![CDATA[<p>LE MANDAT QUINQUENNAL CONSTITUERAIT-IL EN SOI UN OBSTACLE MAJEUR A LA REALISATION DU PROGRAMME D'UN PRESIDENT DE LA REPUBLIQUE EN RD CONGO ?LE MANDAT QUINQUENNAL CONSTITUERAIT-IL EN SOI UN OBSTACLE MAJEUR A LA REALISATION DU PROGRAMME D'UN PRESIDENT DE LA REPUBLIQUE EN RD CONGO ?LE MANDAT QUINQUENNAL CONSTITUERAIT-IL EN SOI UN OBSTACLE MAJEUR A LA REALISATION DU PROGRAMME D'UN PRESIDENT DE LA REPUBLIQUE EN RD CONGO ?LE MANDAT QUINQUENNAL CONSTITUERAIT-IL EN SOI UN OBSTACLE MAJEUR A LA REALISATION DU PROGRAMME D'UN PRESIDENT DE LA REPUBLIQUE EN RD CONGO ?</p>]]></jats:p>
+        </jats:abstract>
+        <publication_date media_type="print">
+          <month>06</month>
+          <day>18</day>
+          <year>2025</year>
+        </publication_date>
+        <pages>
+          <first_page>394</first_page>
+          <last_page>509</last_page>
+        </pages>
+        <doi_data>
+          <doi>10.1819/congo-afrique.2025.1</doi>
+          <resource>http://localhost/article/1</resource>
+        </doi_data>
+      </journal_article>
+    </journal>
+  </body>
+</doi_batch>

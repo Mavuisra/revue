@@ -1,0 +1,2045 @@
+/* Styles pour les formulaires d'authentification */
+.auth-card {
+    max-width: 450px;
+    margin: 2rem auto;
+}
+
+.auth-card .input-group-text {
+    background-color: #f8f9fa;
+    border-right: none;
+    padding: 0.75rem 1rem;
+}
+
+.auth-card .input-group .form-control {
+    border-left: none;
+}
+
+.auth-card .input-group .form-control:focus {
+    border-left: none;
+    box-shadow: none;
+}
+
+.auth-card .input-group-text i {
+    font-size: 1.2rem;
+    color: #6c757d;
+}
+
+.auth-logo {
+    max-height: 80px;
+}
+
+/* Styles pour la table d'abonnement */
+.honneur-row {
+    background-color: rgba(255, 215, 0, 0.1) !important;
+}
+
+.honneur-row td {
+    color: #FFD700 !important;
+    font-weight: bold;
+}
+
+.institution-row {
+    background-color: rgba(184, 134, 11, 0.1) !important;
+}
+
+.institution-row td {
+    color: #B8860B !important;
+    font-weight: bold;
+}
+
+/* Styles pour la page Article */
+.article-header {
+    background: linear-gradient(145deg, rgba(240,240,255,0.5) 0%, rgba(255,255,255,1) 100%);
+}
+
+.article-content {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.article-content h2 {
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+.article-content p {
+    margin-bottom: 1.5rem;
+}
+
+.article-content img {
+    max-width: 100%;
+    height: auto;
+    margin: 2rem 0;
+    border-radius: 0.5rem;
+}
+
+.article-summary {
+    border-left: 4px solid var(--bs-primary);
+}
+
+.article-tags .btn {
+    border-radius: 2rem;
+}
+
+/* Styles pour les cartes d'articles */
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Styles pour la page de recherche */
+.search-form .form-control {
+    border-right: none;
+}
+
+.search-form .form-control:focus {
+    box-shadow: none;
+    border-color: #dee2e6;
+}
+
+.hover-shadow {
+    transition: all 0.3s ease;
+}
+
+.hover-shadow:hover {
+    transform: translateY(-5px);
+    transition: transform 0.3s ease;
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+}
+
+.search-results .card {
+    border: 1px solid rgba(0,0,0,.1);
+}
+
+.search-results .card:hover {
+    border-color: var(--bs-primary);
+}
+
+/* Styles pour les boutons de la page d'accueil */
+.btn-gradient {
+    background: linear-gradient(45deg, #2937f0, #9f1ae2);
+    border: none;
+    color: white;
+    padding: 15px 30px;
+    position: relative;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.btn-gradient::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, #9f1ae2, #2937f0);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: -1;
+}
+
+.btn-gradient:hover::before {
+    opacity: 1;
+}
+
+.btn-gradient:hover {
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(41, 55, 240, 0.3);
+}
+
+.btn-outline-gradient {
+    background: transparent;
+    border: 2px solid transparent;
+    padding: 15px 30px;
+    position: relative;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    background-image: linear-gradient(white, white), linear-gradient(45deg, #2937f0, #9f1ae2);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow: 0 0 0 2px transparent;
+}
+
+.btn-outline-gradient:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(41, 55, 240, 0.15);
+    color: #2937f0;
+}
+
+/* Styles pour l'impression */
+@media print {
+    .article-actions,
+    .related-articles,
+    .article-tags {
+        display: none;
+    }
+}
+
+/* Styles pour la section hero */
+.hero {
+    position: relative;
+    background: var(--bs-primary);
+    color: #bfe5bb;
+    overflow: visible;
+}
+
+.hero .display-3,
+.hero .display-4,
+.hero h1 {
+    color: #bfe5bb !important;
+    position: relative;
+    z-index: 3;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero .lead {
+    opacity: 0.9;
+    font-size: 1.25rem;
+    line-height: 1.7;
+}
+
+.hero-image {
+    position: relative;
+    z-index: 1;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(145deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0) 100%);
+    pointer-events: none;
+}
+
+.hero .btn,
+.hero a,
+.hero-content * {
+    position: relative;
+    z-index: 3;
+}
+
+.z-1, .z-2 {
+    position: relative;
+}
+
+.image-container {
+    position: relative;
+    z-index: 1;
+}
+
+@media (max-width: 991.98px) {
+    .hero {
+        padding-top: 8rem;
+        padding-bottom: 4rem;
+    }
+
+    .hero-content {
+        text-align: center;
+        margin-bottom: 3rem;
+    }
+
+    .hero .d-flex.gap-5 {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 2rem !important;
+    }
+
+    .hero-image {
+        transform: none;
+        margin-top: 2rem;
+    }
+}
+
+/* Styles pour la page Abonnement */
+.pricing-value {
+    padding: 1rem 0;
+}
+
+.badge {
+    font-weight: 500;
+}
+
+.bg-gradient {
+    background: linear-gradient(45deg, #2937f0, #9f1ae2);
+    color: white;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    border: 2px solid white;
+}
+
+.pricing-toggle {
+    margin-bottom: 1rem;
+}
+
+.btn-group .btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+}
+
+.price-monthly,
+.price-yearly {
+    transition: opacity 0.3s ease;
+}
+
+.savings-badge {
+    margin-top: 0.5rem;
+}
+
+.savings-badge .badge {
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+}
+
+/* Styles pour les boutons de la section hero */
+.hero .btn {
+    position: relative;
+    z-index: 3;
+    transition: all 0.3s ease;
+    border-width: 2px;
+    letter-spacing: 0.5px;
+}
+
+.hero .btn-light {
+    background: #bfe5bb;
+    color: #194f41;
+    border-color: #bfe5bb;
+}
+
+.hero .btn-light:hover {
+    background: #bfe5bb;
+    color: #194f41;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(25, 79, 65, 0.2);
+}
+
+.hero .btn-outline-light {
+    border-color: #bfe5bb;
+    color: #bfe5bb;
+}
+
+.hero .btn-outline-light:hover {
+    background: #bfe5bb;
+    color: #194f41;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(25, 79, 65, 0.2);
+}
+
+.hero .btn i {
+    transition: transform 0.3s ease;
+}
+
+.hero .btn:hover i {
+    transform: translateX(5px);
+}
+
+@media (max-width: 576px) {
+    .hero .d-flex.flex-wrap.gap-4 {
+        flex-direction: column;
+        width: 100%;
+        padding: 0 1rem;
+    }
+    
+    .hero .btn {
+        width: 100%;
+        margin: 0.5rem 0;
+    }
+}
+
+/* Styles pour le défilement fluide */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+/* Pour s'assurer que les sections cibles ont un bon espacement */
+section[id] {
+    scroll-margin-top: 100px;
+}
+
+/* Pour les icônes dans la section statistiques */
+.hero .text-light {
+    color: #bfe5bb !important;
+}
+
+.hero .text-light-50 {
+    color: rgba(191, 229, 187, 0.7) !important;
+}
+
+/* Pour s'assurer que tous les textes dans la section hero ont la bonne couleur */
+.hero h1,
+.hero .lead,
+.hero p {
+    color: #bfe5bb;
+}
+
+/* Styles pour le carrousel */
+.hero .carousel {
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.hero .carousel-item {
+    transition: transform 0.6s ease-in-out;
+}
+
+.hero .carousel-item img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.hero .carousel-indicators {
+    margin-bottom: 1rem;
+}
+
+.hero .carousel-indicators button {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #bfe5bb;
+    opacity: 0.5;
+    margin: 0 5px;
+    border: none;
+}
+
+.hero .carousel-indicators button.active {
+    opacity: 1;
+    background-color: #bfe5bb;
+}
+
+/* Styles pour le header et la navigation */
+.navbar {
+    background: var(--gradient-primary);
+    padding: 0.5rem 0;
+    z-index: 1030;
+}
+
+.navbar-brand {
+    padding: 0;
+    margin-right: 1rem;
+}
+
+.navbar-brand img {
+    transition: transform 0.3s ease;
+    max-width: 150px;
+}
+
+.navbar-brand img:hover {
+    transform: scale(1.05);
+}
+
+.nav-link {
+    color: var(--white) !important;
+    font-weight: 500;
+    padding: 0.4rem 0.8rem;
+    margin: 0 0.1rem;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--secondary-color) !important;
+    transform: translateY(-2px);
+}
+
+/* Style pour le lien actif dans la navigation */
+.navbar-nav .nav-link.active {
+    color: var(--secondary-color) !important;
+    font-weight: 600;
+    position: relative;
+    background-color: rgba(255, 235, 1, 0.1);
+}
+
+/* Styles pour le menu utilisateur */
+.action-buttons {
+    display: flex;
+    align-items: center;
+    margin-left: 0.5rem;
+}
+
+.action-buttons .d-flex {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.action-buttons .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+    min-width: 35px;
+    height: 35px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.action-buttons .btn i {
+    font-size: 1rem;
+}
+
+.action-buttons .dropdown {
+    margin-left: 0.3rem;
+}
+
+/* Style pour le bouton profil */
+.btn-profile {
+    background: none;
+    border: none;
+    padding: 0;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.btn-profile:hover {
+    transform: scale(1.1);
+}
+
+.profile-image {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: #194f41;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    overflow: hidden;
+}
+
+.profile-image i {
+    font-size: 2rem;
+}
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Style pour le menu déroulant */
+.dropdown-menu {
+    border: none;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    border-radius: 12px;
+    padding: 0.5rem 0;
+    min-width: 220px;
+    margin-top: 0.5rem;
+}
+
+.dropdown-header {
+    padding: 0.75rem 1.25rem;
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.dropdown-header .profile-image {
+    width: 50px;
+    height: 50px;
+}
+
+.dropdown-header .profile-image i {
+    font-size: 2.2rem;
+}
+
+.dropdown-header .profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.dropdown-item {
+    padding: 0.75rem 1.25rem;
+    color: #194f41;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    transition: all 0.3s ease;
+}
+
+.dropdown-item:hover {
+    background-color: #f8f9fa;
+    color: #194f41;
+    transform: translateX(5px);
+}
+
+.dropdown-item i {
+    font-size: 1.1rem;
+    width: 20px;
+    text-align: center;
+}
+
+.dropdown-divider {
+    margin: 0.5rem 0;
+}
+
+@media (max-width: 768px) {
+    .btn-profile {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .profile-image {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .profile-image i {
+        font-size: 1.8rem;
+    }
+    
+    .dropdown-header .profile-image {
+        width: 45px;
+        height: 45px;
+    }
+    
+    .dropdown-header .profile-image i {
+        font-size: 2rem;
+    }
+}
+
+/* Style pour la barre de recherche */
+.search-box {
+    position: relative;
+    margin-right: 1rem;
+}
+
+.search-box .form-control {
+    border: 1px solid #dee2e6;
+    border-radius: 18px;
+    padding: 0.4rem 0.8rem 0.4rem 1rem;
+    padding-right: 35px;
+    background-color: #fff;
+    height: 35px;
+    font-size: 0.9rem;
+}
+
+.search-box .btn-search {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #6c757d;
+    padding: 0.4rem 0.8rem;
+    z-index: 2;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 991.98px) {
+    .navbar-brand img {
+        max-width: 130px;
+    }
+    
+    .action-buttons {
+        margin-top: 0.8rem;
+    }
+    
+    .search-box {
+        margin: 0.8rem 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar-brand img {
+        max-width: 120px;
+    }
+    
+    .action-buttons .btn-outline-primary {
+        padding: 0.4rem 0.8rem;
+        min-width: 120px;
+    }
+}
+
+/* Styles pour la page de profil */
+.profile-page {
+    padding-top: 120px;
+}
+
+.profile-page .hero {
+    background: linear-gradient(135deg, #6B73FF 0%, #000DFF 100%);
+    color: white;
+    padding: 4rem 0;
+    margin-bottom: 3rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.profile-page .hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('../images/pattern.svg') repeat;
+    opacity: 0.1;
+}
+
+.profile-page .hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.profile-page .hero h1 {
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.profile-page .hero .lead {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* Styles pour la photo de profil */
+.profile-image-container {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: #f8f9fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.profile-image-preview {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-image-placeholder {
+    font-size: 5rem;
+    color: #6c757d;
+}
+
+/* Styles pour les cartes */
+.profile-page .card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-page .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.profile-page .card-body {
+    padding: 2rem;
+}
+
+.profile-page .card-title {
+    font-weight: 600;
+    color: #2d3436;
+    margin-bottom: 1.5rem;
+}
+
+.profile-page .card-subtitle {
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+/* Styles pour les statistiques */
+.profile-page .display-4 {
+    font-weight: 700;
+    color: #000DFF;
+    margin-bottom: 0.5rem;
+}
+
+.profile-page .text-muted {
+    font-size: 0.9rem;
+}
+
+/* Styles pour les boutons */
+.profile-page .btn {
+    padding: 0.8rem 1.5rem;
+    border-radius: 10px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.profile-page .btn-outline-primary {
+    border-color: #000DFF;
+    color: #000DFF;
+}
+
+.profile-page .btn-outline-primary:hover {
+    background-color: #000DFF;
+    color: white;
+}
+
+.profile-page .btn-outline-danger {
+    border-color: #dc3545;
+    color: #dc3545;
+}
+
+.profile-page .btn-outline-danger:hover {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* Styles pour la liste des articles */
+.profile-page .list-group-item {
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.profile-page .list-group-item:hover {
+    background-color: #f8f9fa;
+    transform: translateX(5px);
+}
+
+.profile-page .list-group-item h6 {
+    font-weight: 600;
+    color: #2d3436;
+}
+
+/* Styles pour les informations */
+.profile-page .form-label {
+    font-weight: 500;
+    color: #6c757d;
+    margin-bottom: 0.5rem;
+}
+
+.profile-page p {
+    color: #2d3436;
+    margin-bottom: 0;
+}
+
+/* Styles pour les alertes */
+.profile-page .alert {
+    border: none;
+    border-radius: 10px;
+    padding: 1rem 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.profile-page .alert-success {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.profile-page .alert-danger {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    .profile-page .hero {
+        padding: 3rem 0;
+    }
+    
+    .profile-page .card-body {
+        padding: 1.5rem;
+    }
+    
+    .profile-image-container {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .profile-image-placeholder {
+        font-size: 4rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .profile-page {
+        padding-top: 100px;
+    }
+    
+    .profile-page .hero {
+        padding: 2rem 0;
+    }
+    
+    .profile-page .hero h1 {
+        font-size: 2rem;
+    }
+    
+    .profile-page .hero .lead {
+        font-size: 1rem;
+    }
+    
+    .profile-page .card-body {
+        padding: 1rem;
+    }
+    
+    .profile-page .display-4 {
+        font-size: 2.5rem;
+    }
+}
+
+/* Styles pour la page d'édition de profil */
+.edit-profile-page {
+    padding-top: 100px;
+    min-height: calc(100vh - 100px);
+}
+
+.edit-profile-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.edit-profile-card .card-header {
+    border-bottom: 1px solid #dee2e6;
+    padding: 1rem;
+    background-color: #fff;
+}
+
+.edit-profile-card .card-body {
+    padding: 1.5rem;
+}
+
+.edit-profile-form .form-label {
+    font-weight: 500;
+    color: #495057;
+}
+
+.edit-profile-form .form-control {
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+    padding: 0.6rem 1rem;
+}
+
+.edit-profile-form .form-control:focus {
+    border-color: #194f41;
+    box-shadow: 0 0 0 0.2rem rgba(25, 79, 65, 0.25);
+}
+
+.edit-profile-form textarea.form-control {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.edit-profile-form hr {
+    border-color: #dee2e6;
+    margin: 2rem 0;
+}
+
+.edit-profile-form h6 {
+    color: #194f41;
+    font-weight: 600;
+}
+
+.edit-profile-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+.edit-profile-actions .btn {
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.edit-profile-actions .btn i {
+    margin-right: 0.5rem;
+}
+
+.edit-profile-actions .btn-outline-secondary {
+    color: #6c757d;
+    border-color: #dee2e6;
+}
+
+.edit-profile-actions .btn-outline-secondary:hover {
+    background-color: #f8f9fa;
+    border-color: #dee2e6;
+    color: #495057;
+}
+
+.edit-profile-actions .btn-primary {
+    background-color: #194f41;
+    border-color: #194f41;
+}
+
+.edit-profile-actions .btn-primary:hover {
+    background-color: #133a30;
+    border-color: #133a30;
+}
+
+/* Responsive styles pour la page d'édition de profil */
+@media (max-width: 768px) {
+    .edit-profile-page {
+        padding-top: 80px;
+    }
+    
+    .edit-profile-card .card-body {
+        padding: 1rem;
+    }
+    
+    .edit-profile-actions {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .edit-profile-actions .btn {
+        width: 100%;
+    }
+}
+
+/* Styles pour le tableau de bord */
+.dashboard-page {
+    padding-top: 120px;
+    min-height: calc(100vh - 100px);
+    background-color: var(--light-bg);
+}
+
+.dashboard-header {
+    background: var(--gradient-primary);
+    color: white;
+    padding: 3rem 0;
+    margin-bottom: 3rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.dashboard-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0) 100%);
+    pointer-events: none;
+}
+
+.dashboard-header .display-4 {
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.dashboard-header .lead {
+    font-size: 1.25rem;
+    opacity: 0.9;
+}
+
+.welcome-section {
+    background: white;
+    border-radius: 20px;
+    padding: 2.5rem;
+    margin-bottom: 3rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.welcome-section h2 {
+    color: var(--primary-color);
+    font-weight: 700;
+    margin-bottom: 1rem;
+    font-size: 2rem;
+}
+
+.welcome-section p {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    margin-bottom: 0;
+}
+
+.stats-card {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.stats-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+.stats-number {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.stats-label {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.dashboard-card {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    margin-bottom: 2rem;
+    height: 100%;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+.dashboard-card .card-header {
+    background: none;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    padding: 1.5rem 2rem;
+}
+
+.dashboard-card .card-title {
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+.dashboard-card .card-body {
+    padding: 2rem;
+}
+
+.quick-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.quick-actions .btn {
+    padding: 1rem 1.5rem;
+    border-radius: 12px;
+    font-weight: 500;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    transition: all 0.3s ease;
+}
+
+.quick-actions .btn i {
+    font-size: 1.5rem;
+}
+
+.quick-actions .btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.activity-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.activity-item {
+    padding: 1.25rem;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.activity-item:last-child {
+    border-bottom: none;
+}
+
+.activity-item:hover {
+    background-color: rgba(0,0,0,0.02);
+    transform: translateX(5px);
+}
+
+.activity-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: var(--light-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 1.25rem;
+    color: var(--primary-color);
+    font-size: 1.5rem;
+}
+
+.activity-content {
+    flex: 1;
+}
+
+.activity-title {
+    margin: 0;
+    font-weight: 600;
+    color: var(--text-color);
+    font-size: 1.1rem;
+}
+
+.activity-time {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-top: 0.25rem;
+}
+
+/* Responsive styles pour le tableau de bord */
+@media (max-width: 768px) {
+    .dashboard-header {
+        padding: 2rem 0;
+        margin-bottom: 2rem;
+    }
+
+    .welcome-section {
+        padding: 1.5rem;
+        margin-bottom: 2rem;
+    }
+
+    .stats-card {
+        padding: 1.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .stats-number {
+        font-size: 2rem;
+    }
+
+    .dashboard-card {
+        margin-bottom: 1.5rem;
+    }
+
+    .dashboard-card .card-header {
+        padding: 1.25rem;
+    }
+
+    .dashboard-card .card-body {
+        padding: 1.25rem;
+    }
+
+    .activity-item {
+        padding: 1rem;
+    }
+
+    .activity-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 1.25rem;
+    }
+}
+
+/* Harmonisation des styles entre les pages */
+.profile-page,
+.edit-profile-page,
+.dashboard-page {
+    padding-top: 120px;
+    min-height: calc(100vh - 100px);
+    background-color: var(--light-bg);
+}
+
+.profile-card,
+.edit-profile-card,
+.dashboard-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+    margin-bottom: 1.5rem;
+    background: white;
+}
+
+.profile-card:hover,
+.edit-profile-card:hover,
+.dashboard-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-header {
+    background: none;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    padding: 1.5rem;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.btn {
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Styles pour les images de profil */
+.profile-image-container {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: #f8f9fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    border: 2px solid #194f41;
+    flex-shrink: 0;
+}
+
+.profile-image-preview {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.profile-image-placeholder {
+    font-size: 1.8rem;
+    color: #6c757d;
+}
+
+/* Ajustement pour la page d'upload */
+.upload-profile .profile-image-container {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 1.5rem;
+}
+
+.upload-profile .profile-image-placeholder {
+    font-size: 4rem;
+}
+
+/* Ajustement pour la page de profil */
+.profile-page .profile-image-container {
+    width: 50px;
+    height: 50px;
+    margin: 0;
+}
+
+.profile-page .profile-image-placeholder {
+    font-size: 1.8rem;
+}
+
+/* Styles pour les informations du profil */
+.profile-page .card-title {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.profile-page .text-muted {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.profile-page .profile-actions {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.profile-page .profile-actions .btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+
+/* Media queries pour la responsivité */
+@media (max-width: 768px) {
+    .profile-page .d-flex.align-items-center {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+    
+    .profile-page .profile-image-container {
+        margin: 0 auto 1rem;
+    }
+    
+    .profile-page .profile-actions {
+        justify-content: center;
+        width: 100%;
+    }
+    
+    .profile-page .profile-actions .btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* Styles pour la page de changement de mot de passe */
+.change-password-page {
+    padding-top: 120px;
+    min-height: calc(100vh - 100px);
+    background-color: var(--light-bg);
+}
+
+.change-password-card {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    margin-bottom: 2rem;
+    border: none;
+}
+
+.change-password-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+.change-password-card .card-header {
+    background: none;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    padding: 2rem;
+}
+
+.change-password-card .card-title {
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 1.75rem;
+    margin: 0;
+}
+
+.change-password-card .card-subtitle {
+    color: #6c757d;
+    font-size: 1.1rem;
+    margin: 0.5rem 0 0;
+}
+
+.change-password-card .card-body {
+    padding: 2rem;
+}
+
+.change-password-form .form-label {
+    font-weight: 500;
+    color: #495057;
+    margin-bottom: 0.75rem;
+    font-size: 1.1rem;
+}
+
+.change-password-form .input-group {
+    margin-bottom: 1.5rem;
+}
+
+.change-password-form .input-group-text {
+    background-color: #f8f9fa;
+    border-right: none;
+    color: #6c757d;
+    padding: 0.75rem 1rem;
+}
+
+.change-password-form .form-control {
+    border-left: none;
+    padding: 0.75rem 1rem;
+    font-size: 1.1rem;
+}
+
+.change-password-form .form-control:focus {
+    border-color: #dee2e6;
+    box-shadow: none;
+}
+
+.change-password-form .toggle-password {
+    border-left: none;
+    color: #6c757d;
+    padding: 0.75rem 1rem;
+}
+
+.change-password-form .toggle-password:hover {
+    background-color: #f8f9fa;
+    color: #495057;
+}
+
+.change-password-form .btn {
+    padding: 0.75rem 1.5rem;
+    font-weight: 500;
+    font-size: 1.1rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.change-password-form .btn i {
+    font-size: 1.1rem;
+}
+
+/* Styles pour la carte des conseils de sécurité */
+.card {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    border: none;
+    margin-bottom: 2rem;
+}
+
+.card .card-body {
+    padding: 2rem;
+}
+
+.card .card-title {
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.card ul li {
+    color: #495057;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.card ul li i {
+    font-size: 1.2rem;
+    width: 24px;
+    text-align: center;
+}
+
+/* Responsive styles pour la page de changement de mot de passe */
+@media (max-width: 991px) {
+    .change-password-card .card-header {
+        padding: 1.5rem;
+    }
+
+    .change-password-card .card-body {
+        padding: 1.5rem;
+    }
+
+    .card .card-body {
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .change-password-card .card-header {
+        padding: 1.25rem;
+    }
+
+    .change-password-card .card-body {
+        padding: 1.25rem;
+    }
+
+    .change-password-form .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .change-password-form .d-flex {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .card .card-body {
+        padding: 1.25rem;
+    }
+}
+
+/* Styles pour les notifications */
+.notifications-list {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.notification-item {
+    transition: all 0.3s ease;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.notification-item:hover {
+    background-color: #f8f9fa;
+    transform: translateX(5px);
+}
+
+.notification-item:last-child {
+    border-bottom: none !important;
+}
+
+.notification-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(13, 110, 253, 0.1);
+    border-radius: 50%;
+}
+
+.notification-item h4 {
+    color: #2d3436;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 0.25rem;
+}
+
+.notification-item p {
+    font-size: 0.8rem;
+}
+
+/* Scrollbar personnalisée pour la liste des notifications */
+.notifications-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+.notifications-list::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+}
+
+.notifications-list::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 3px;
+}
+
+.notifications-list::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+.login-links {
+    margin-top: 1.5rem;
+    text-align: center;
+    padding-top: 1.5rem;
+    border-top: 1px solid #ddd;
+}
+
+.login-links p {
+    margin: 0.5rem 0;
+}
+
+.login-links a {
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.login-links a:hover {
+    color: #0056b3;
+}
+
+.login-links .btn {
+    display: inline-block;
+    margin: 0.5rem 0;
+}
+
+/* Styles d'administration */
+.admin-container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.dashboard-container {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    min-height: 100vh;
+}
+
+.sidebar {
+    background: #2c3e50;
+    color: white;
+    padding: 1rem;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-menu li {
+    margin-bottom: 0.5rem;
+}
+
+.sidebar-menu a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    display: block;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.sidebar-menu a:hover {
+    background-color: #34495e;
+}
+
+.main-content {
+    padding: 2rem;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.stat-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card h3 {
+    margin: 0;
+    color: #2c3e50;
+}
+
+.stat-card p {
+    margin: 0.5rem 0 0;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #007bff;
+}
+
+.articles-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.article-card {
+    background: white;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.article-card h2 {
+    color: #2c3e50;
+    margin-top: 0;
+    font-size: 1.2rem;
+}
+
+.article-card p {
+    margin: 0.5rem 0;
+    color: #666;
+}
+
+.article-card strong {
+    color: #2c3e50;
+}
+
+.article-actions {
+    margin-top: 1rem;
+    display: flex;
+    gap: 1rem;
+}
+
+/* Responsive pour l'administration */
+@media (max-width: 768px) {
+    .dashboard-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .sidebar {
+        display: none;
+    }
+    
+    .articles-list {
+        grid-template-columns: 1fr;
+    }
+    
+    .article-actions {
+        flex-direction: column;
+    }
+}
+
+/* Styles du blog */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('../images/blog-hero.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 120px 0;
+    margin-bottom: 50px;
+}
+
+.tag-badge {
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    color: #6c757d;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    margin: 3px;
+    display: inline-block;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.tag-badge:hover {
+    background-color: #e9ecef;
+    color: #495057;
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+.category-badge {
+    background-color: #0d6efd;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    margin: 3px;
+    display: inline-block;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.category-badge:hover {
+    background-color: #0b5ed7;
+    color: white;
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+.blog-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    height: 100%;
+    background: white;
+}
+
+.blog-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.blog-card .card-img-top {
+    height: 250px;
+    object-fit: cover;
+    transition: all 0.5s ease;
+}
+
+.blog-card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+.blog-card .card-body {
+    padding: 1.5rem;
+}
+
+.blog-card .card-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    line-height: 1.4;
+}
+
+.blog-card .card-title a {
+    color: #2c3e50;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.blog-card .card-title a:hover {
+    color: #0d6efd;
+}
+
+.blog-card .card-meta {
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.blog-card .card-meta i {
+    font-size: 1rem;
+    color: #0d6efd;
+}
+
+.blog-card .card-text {
+    color: #6c757d;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.blog-card .card-footer {
+    background: none;
+    border-top: 1px solid #eee;
+    padding: 1rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.blog-card .read-more {
+    color: #0d6efd;
+    text-decoration: none;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.blog-card .read-more:hover {
+    color: #0b5ed7;
+    gap: 0.8rem;
+}
+
+.sidebar-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    margin-bottom: 2rem;
+}
+
+.sidebar-card .card-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #0d6efd;
+}
+
+.search-form {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 30px;
+    padding: 0.5rem;
+}
+
+.search-form .form-control {
+    background: transparent;
+    border: none;
+    color: white;
+    padding: 0.5rem 1rem;
+}
+
+.search-form .form-control::placeholder {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.search-form .btn {
+    border-radius: 20px;
+    padding: 0.5rem 1.5rem;
+}
+
+/* Styles pour les H1 avec effet d'écriture */
+h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: var(--bs-primary);
+}
+
+.hero h1 {
+    color: #bfe5bb !important;
+    position: relative;
+    z-index: 3;
+}
+
+.card h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+section h1 {
+    margin-bottom: 2rem;
+    position: relative;
+    padding-bottom: 1rem;
+}
+
+/* Styles pour les cartes d'auteurs */
+.author-card {
+    transition: all 0.3s ease;
+}
+
+.author-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+    border-color: var(--bs-primary) !important;
+}
+
+.author-card .editorial-board-badge {
+    position: absolute;
+    bottom: -5px;
+    right: -5px;
+    z-index: 1;
+}
+
+.author-card .editorial-board-icon {
+    width: 24px;
+    height: 24px;
+}
+
+/* Style pour la modal des auteurs */
+.modal-content {
+    border: none;
+    border-radius: 1rem;
+}
+
+.modal-header {
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+    background-color: rgba(0,157,61,0.05);
+    border-radius: 1rem 1rem 0 0;
+}
+
+.modal-body {
+    padding: 2rem;
+}
+
+.list-group-item-action:hover {
+    background-color: rgba(0,157,61,0.05);
+}
+
+.badges img {
+    margin: 0 5px;
+    transition: transform 0.2s ease;
+}
+
+.badges img:hover {
+    transform: scale(1.1);
+} 

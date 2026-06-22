@@ -1,0 +1,184 @@
+<?php
+// Démarrer la session
+session_start();
+
+// Vérifier que l'utilisateur est connecté
+if (!isset($_SESSION['user_id'])) {
+    http_response_code(401);
+    echo json_encode(['error' => 'Non autorisé. Veuillez vous connecter.']);
+    exit();
+}
+
+// Vérifier la méthode HTTP
+if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
+    http_response_code(405);
+    echo json_encode(['error' => 'Méthode non autorisée']);
+    exit();
+}
+
+// Inclure les fichiers nécessaires
+require_once __DIR__ . '/../config/database.php';
+require_once __DIR__ . '/../includes/env.php';
+
+// Récupérer et valider les données
+$data = json_decode(file_get_contents('php://input'), true);
+
+if (!isset($data['article_id']) || !is_numeric($data['article_id'])) {
+    http_response_code(400);
+    echo json_encode(['error' => 'ID d\'article invalide']);
+    exit();
+}
+
+$article_id = (int)$data['article_id'];
+$user_id = $_SESSION['user_id'];
+
+// Classe de paiement
+class FlexPayAPI {
+    private $merchantId;
+    private $token;
+    private $baseUrl = 'https://backend.flexpay.cd/api/rest/v1/paymentService';
+    private $amount = 2.0; // Montant fixe pour les articles
+
+    public function __construct() {
+        $this->merchantId = $_ENV['FLEXPAY_MERCHANT_ID'] ?? getenv('FLEXPAY_MERCHANT_ID');
+        $this->token = $_ENV['FLEXPAY_TOKEN'] ?? getenv('FLEXPAY_TOKEN');
+
+        if (empty($this->merchantId) || empty($this->token)) {
+            throw new Exception("Configuration FlexPay manquante");
+        }
+    }
+
+    public function createPayment($article_id, $user_id) {
+        try {
+            global $pdo;
+            
+            // Récupérer le numéro de téléphone de l'utilisateur
+            $stmt = $pdo->prepare("SELECT phone FROM users WHERE id = ?");
+            $stmt->execute([$user_id]);
+            $user = $stmt->fetch(PDO::FETCH_ASSOC);
+            
+            if (!$user || empty($user['phone'])) {
+                return [
+                    'success' => false,
+                    'error' => "Votre numéro de téléphone est nécessaire pour le paiement. Veuillez compléter votre profil."
+                ];
+            }
+            
+            $orderNumber = uniqid('CA') . time();
+            
+            // Préparation des données pour FlexPay
+            $data = [
+                'merchant' => $this->merchantId,
+                'amount' => $this->amount,
+                'currency' => 'USD',
+                'phone' => $user['phone'], // Ajout du numéro de téléphone requis
+                'orderNumber' => $orderNumber,
+                'description' => "Achat de l'article " . $article_id,
+                'callbackUrl' => 'https://' . $_SERVER['HTTP_HOST'] . '/payment/callback.php',
+                'returnUrl' => 'https://' . $_SERVER['HTTP_HOST'] . '/payment/retour.php'
+            ];
+            
+            // Log des données envoyées
+            error_log("Tentative de paiement FlexPay - Données envoyées: " . json_encode($data));
+
+            $ch = curl_init($this->baseUrl);
+            curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+            curl_setopt($ch, CURLOPT_POST, true);
+            curl_setopt($ch, CURLOPT_POSTFIELDS, json_encode($data));
+            curl_setopt($ch, CURLOPT_HTTPHEADER, [
+                'Authorization: ' . $this->token,
+                'Content-Type: application/json'
+            ]);
+            curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, true);
+            curl_setopt($ch, CURLOPT_SSL_VERIFYHOST, 2);
+
+            $response = curl_exec($ch);
+            $httpCode = curl_getinfo($ch, CURLINFO_HTTP_CODE);
+            $curlError = curl_error($ch);
+            curl_close($ch);
+
+            if ($curlError) {
+                throw new Exception("Erreur cURL: " . $curlError);
+            }
+
+            if ($httpCode !== 200) {
+                throw new Exception("Erreur HTTP: " . $httpCode);
+            }
+
+            $result = json_decode($response, true);
+            if (json_last_error() !== JSON_ERROR_NONE) {
+                throw new Exception("Erreur de décodage JSON: " . json_last_error_msg());
+            }
+
+            if (!isset($result['code']) || $result['code'] !== '1') {
+                throw new Exception("Erreur FlexPay: " . ($result['message'] ?? 'Erreur inconnue'));
+            }
+
+            // Enregistrer le paiement en attente dans la base de données
+            $stmt = $pdo->prepare("
+                INSERT INTO article_purchases (
+                    user_id, 
+                    article_id, 
+                    order_number, 
+                    amount, 
+                    status, 
+                    created_at
+                ) VALUES (?, ?, ?, ?, 'pending', NOW())
+            ");
+            
+            $stmt->execute([
+                $user_id,
+                $article_id,
+                $orderNumber,
+                $this->amount
+            ]);
+
+            return [
+                'success' => true,
+                'payment_url' => $result['payment_url'],
+                'order_number' => $orderNumber
+            ];
+
+        } catch (Exception $e) {
+            error_log("Erreur FlexPay: " . $e->getMessage());
+            return [
+                'success' => false,
+                'error' => $e->getMessage()
+            ];
+        }
+    }
+}
+
+try {
+    // Initialiser l'API FlexPay
+    $flexpay = new FlexPayAPI();
+    
+    // Créer le paiement
+    $result = $flexpay->createPayment($article_id, $user_id);
+    
+    if ($result['success']) {
+        // Enregistrer l'ID de l'article et le numéro de commande dans la session
+        $_SESSION['payment_article_id'] = $article_id;
+        $_SESSION['payment_order_number'] = $result['order_number'];
+        
+        // Retourner la réponse
+        header('Content-Type: application/json');
+        echo json_encode([
+            'success' => true,
+            'payment_url' => $result['payment_url']
+        ]);
+    } else {
+        http_response_code(500);
+        echo json_encode([
+            'success' => false,
+            'error' => $result['error']
+        ]);
+    }
+} catch (Exception $e) {
+    error_log("Erreur API paiement: " . $e->getMessage());
+    http_response_code(500);
+    echo json_encode([
+        'success' => false,
+        'error' => 'Une erreur est survenue lors du traitement du paiement'
+    ]);
+} 

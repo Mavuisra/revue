@@ -1,0 +1,233 @@
+/* Google One Tap — notification connexion (styles isolés du thème site) */
+
+#ca-google-prompt {
+    all: initial;
+    position: fixed !important;
+    top: 24px !important;
+    right: 24px !important;
+    left: auto !important;
+    bottom: auto !important;
+    z-index: 2147483000 !important;
+    display: block !important;
+    max-width: 396px !important;
+    width: calc(100vw - 48px) !important;
+    font-family: "Google Sans", Roboto, Arial, sans-serif !important;
+    font-size: 14px !important;
+    line-height: 1.4 !important;
+    pointer-events: none !important;
+    opacity: 0 !important;
+    transform: translateY(-10px) !important;
+    transition: opacity 0.35s ease, transform 0.35s ease !important;
+    -webkit-font-smoothing: antialiased !important;
+    -moz-osx-font-smoothing: grayscale !important;
+}
+
+#ca-google-prompt.ca-google-prompt--visible {
+    pointer-events: auto !important;
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+
+#ca-google-prompt *,
+#ca-google-prompt *::before,
+#ca-google-prompt *::after {
+    box-sizing: border-box !important;
+}
+
+#ca-google-prompt .ca-google-prompt__card {
+    display: block !important;
+    background: #1f1f1f !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.55) !important;
+    overflow: hidden !important;
+    color: #e8eaed !important;
+    text-align: left !important;
+}
+
+#ca-google-prompt .ca-google-prompt__header {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 12px !important;
+    padding: 14px 16px 12px !important;
+    margin: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    width: 100% !important;
+}
+
+#ca-google-prompt .ca-google-prompt__logo {
+    display: block !important;
+    width: 20px !important;
+    height: 20px !important;
+    min-width: 20px !important;
+    flex-shrink: 0 !important;
+}
+
+#ca-google-prompt .ca-google-prompt__header-text {
+    display: block !important;
+    flex: 1 1 auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    font-size: 13px !important;
+    line-height: 1.35 !important;
+    font-weight: 400 !important;
+    color: #e8eaed !important;
+    text-align: left !important;
+    white-space: normal !important;
+}
+
+#ca-google-prompt .ca-google-prompt__close {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 32px !important;
+    height: 32px !important;
+    min-width: 32px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    border-radius: 50% !important;
+    background: transparent !important;
+    color: #9aa0a6 !important;
+    cursor: pointer !important;
+    flex-shrink: 0 !important;
+    line-height: 1 !important;
+    font: inherit !important;
+    transition: background 0.2s ease, color 0.2s ease !important;
+}
+
+#ca-google-prompt .ca-google-prompt__close:hover {
+    background: rgba(255, 255, 255, 0.08) !important;
+    color: #e8eaed !important;
+}
+
+#ca-google-prompt .ca-google-prompt__divider {
+    display: block !important;
+    height: 1px !important;
+    background: rgba(255, 255, 255, 0.1) !important;
+    margin: 0 16px !important;
+    border: none !important;
+}
+
+#ca-google-prompt .ca-google-prompt__body {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: flex-start !important;
+    gap: 14px !important;
+    padding: 16px !important;
+    margin: 0 !important;
+    background: transparent !important;
+}
+
+#ca-google-prompt .ca-google-prompt__avatar {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 40px !important;
+    height: 40px !important;
+    min-width: 40px !important;
+    border-radius: 50% !important;
+    background: #3c4043 !important;
+    color: #9aa0a6 !important;
+    flex-shrink: 0 !important;
+    overflow: hidden !important;
+}
+
+#ca-google-prompt .ca-google-prompt__avatar svg {
+    display: block !important;
+    width: 24px !important;
+    height: 24px !important;
+}
+
+#ca-google-prompt .ca-google-prompt__avatar img {
+    display: block !important;
+    width: 40px !important;
+    height: 40px !important;
+    border-radius: 50% !important;
+    object-fit: cover !important;
+}
+
+#ca-google-prompt .ca-google-prompt__onetap {
+    display: block !important;
+    width: 100% !important;
+    padding: 0 8px 12px !important;
+    margin: 0 !important;
+    background: transparent !important;
+}
+
+#ca-google-prompt .ca-google-prompt__onetap[hidden],
+#ca-google-prompt #ca-google-prompt-fallback[hidden] {
+    display: none !important;
+}
+
+#ca-google-prompt #ca-google-prompt-fallback {
+    display: block !important;
+}
+
+#ca-google-prompt .ca-google-prompt__info {
+    display: block !important;
+    min-width: 0 !important;
+    flex: 1 1 auto !important;
+}
+
+#ca-google-prompt .ca-google-prompt__name {
+    display: block !important;
+    margin: 0 0 4px !important;
+    padding: 0 !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    color: #e8eaed !important;
+    line-height: 1.3 !important;
+    text-align: left !important;
+}
+
+#ca-google-prompt .ca-google-prompt__desc {
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    font-size: 13px !important;
+    line-height: 1.45 !important;
+    color: #9aa0a6 !important;
+    text-align: left !important;
+}
+
+#ca-google-prompt .ca-google-prompt__btn {
+    display: block !important;
+    margin: 0 16px 16px !important;
+    padding: 11px 20px !important;
+    background: #1a73e8 !important;
+    color: #ffffff !important;
+    text-align: center !important;
+    text-decoration: none !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    line-height: 1.4 !important;
+    border: none !important;
+    border-radius: 999px !important;
+    cursor: pointer !important;
+    transition: background 0.2s ease, box-shadow 0.2s ease !important;
+    box-shadow: none !important;
+}
+
+#ca-google-prompt .ca-google-prompt__btn:hover,
+#ca-google-prompt .ca-google-prompt__btn:focus {
+    background: #1765cc !important;
+    color: #ffffff !important;
+    text-decoration: none !important;
+    box-shadow: 0 1px 4px rgba(26, 115, 232, 0.45) !important;
+}
+
+@media (max-width: 480px) {
+    #ca-google-prompt {
+        top: 16px !important;
+        right: 16px !important;
+        width: calc(100vw - 32px) !important;
+    }
+
+    #ca-google-prompt .ca-google-prompt__header-text {
+        font-size: 12px !important;
+    }
+}

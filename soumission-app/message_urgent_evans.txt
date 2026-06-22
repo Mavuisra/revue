@@ -1,0 +1,42 @@
+URGENT - Message pour Evans Atoni (Crossref Support)
+
+Objet : Activation environnement TEST requis - luyeyejosue@gmail.com/cspe
+
+Bonjour Evans,
+
+🔍 DÉCOUVERTE IMPORTANTE :
+
+J'ai testé manuellement les identifiants que vous avez fournis :
+- Login : luyeyejosue@gmail.com/cspe
+- Password : [mot de passe fourni]
+
+📊 RÉSULTATS DES TESTS :
+
+❌ ENVIRONNEMENT TEST :
+- URL : https://test.crossref.org/servlet/deposit
+- Résultat : "Identifiants incorrects"
+
+✅ ENVIRONNEMENT PRODUCTION :
+- URL : https://doi.crossref.org/servlet/deposit  
+- Résultat : Connexion réussie (erreur "GET not supported" normale)
+
+🎯 PROBLÈME IDENTIFIÉ :
+
+Les identifiants fonctionnent en PRODUCTION mais pas en TEST.
+Pour développer et tester notre système, nous avons besoin de l'accès TEST.
+
+🙏 DEMANDE :
+
+Pouvez-vous activer les identifiants luyeyejosue@gmail.com/cspe 
+sur l'environnement TEST (test.crossref.org) ?
+
+⏰ URGENCE :
+
+Notre système est prêt à 100%, nous attendons uniquement cette activation 
+pour finaliser les tests avant la mise en production.
+
+Merci pour votre aide précieuse !
+
+Cordialement,
+[Votre nom]
+Congo-Afrique Journal 

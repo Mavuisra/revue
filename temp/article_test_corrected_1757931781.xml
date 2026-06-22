@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<doi_batch xmlns="http://www.crossref.org/schema/4.4.2" version="4.4.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1" xsi:schemaLocation="http://www.crossref.org/schema/4.4.2 http://www.crossref.org/schema/deposit/crossref4.4.2.xsd">
+  <head>
+    <doi_batch_id>congoafrique_test_corrected_1757931781_20250915122301</doi_batch_id>
+    <timestamp>20250915122301000</timestamp>
+    <depositor>
+      <depositor_name>luyeyejosue@gmail.com/cspe</depositor_name>
+      <email_address>luyeyejosue@gmail.com</email_address>
+    </depositor>
+    <registrant>Congo-Afrique</registrant>
+  </head>
+  <body xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1">
+    <journal xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1">
+      <journal_metadata>
+        <full_title>Congo-Afrique</full_title>
+        <abbrev_title>CA</abbrev_title>
+        <issn media_type="print">1234-5678</issn>
+      </journal_metadata>
+      <journal_issue>
+        <publication_date media_type="print">
+          <year>2025</year>
+        </publication_date>
+        <journal_volume>
+          <volume>1</volume>
+        </journal_volume>
+        <issue>1</issue>
+      </journal_issue>
+      <journal_article xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1" publication_type="full_text" xml:lang="fr">
+        <titles>
+          <title>Test Article Corrigé pour Crossref</title>
+        </titles>
+        <contributors>
+          <person_name sequence="first" contributor_role="author">
+            <given_name>Jean</given_name>
+            <surname>Dupont</surname>
+            <affiliation>
+              <institution>
+                <institution_name>Université de Kinshasa</institution_name>
+              </institution>
+            </affiliation>
+          </person_name>
+          <person_name sequence="additional" contributor_role="author">
+            <given_name>Marie</given_name>
+            <surname>Martin</surname>
+            <affiliation>
+              <institution>
+                <institution_name>Université de Kinshasa</institution_name>
+              </institution>
+            </affiliation>
+          </person_name>
+          <person_name sequence="additional" contributor_role="author">
+            <given_name>Pierre</given_name>
+            <surname>Durand</surname>
+            <affiliation>
+              <institution>
+                <institution_name>Université de Kinshasa</institution_name>
+              </institution>
+            </affiliation>
+          </person_name>
+        </contributors>
+        <jats:abstract xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1" xml:lang="fr">
+          <jats:p><![CDATA[Abstract de test pour vérifier que les corrections fonctionnent correctement.]]></jats:p>
+        </jats:abstract>
+        <publication_date media_type="print">
+          <year>2025</year>
+        </publication_date>
+        <pages>
+          <first_page>1</first_page>
+          <last_page>10</last_page>
+        </pages>
+        <doi_data>
+          <doi>10.64065/congoafrique.test.1757931781</doi>
+          <resource>https://congoafrique.cd/article/test-corrected</resource>
+        </doi_data>
+      </journal_article>
+    </journal>
+  </body>
+</doi_batch>

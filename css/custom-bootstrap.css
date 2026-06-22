@@ -1,0 +1,130 @@
+/* Surcharge des variables Bootstrap */
+:root {
+    --bs-primary: #009d3d;
+    --bs-primary-rgb: 0, 157, 61;
+    --bs-secondary: #ffeb01;
+    --bs-secondary-rgb: 255, 235, 1;
+    --bs-success: #28a745;
+    --bs-info: #17a2b8;
+    --bs-warning: #ffc107;
+    --bs-danger: #dc3545;
+    --bs-light: #f8f9fa;
+    --bs-dark: #2c3e50;
+}
+
+/* Surcharge des styles de base */
+.btn-primary {
+    background-color: var(--bs-primary);
+    border-color: var(--bs-primary);
+}
+
+.btn-primary:hover {
+    background-color: #008533;
+    border-color: #008533;
+}
+
+.btn-secondary {
+    background-color: var(--bs-secondary);
+    border-color: var(--bs-secondary);
+    color: #000;
+}
+
+.btn-secondary:hover {
+    background-color: #e6d300;
+    border-color: #e6d300;
+    color: #000;
+}
+
+/* Surcharge de la navbar */
+.navbar {
+    background: linear-gradient(135deg, var(--bs-primary), #008533);
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+    color: var(--bs-secondary);
+}
+
+/* Surcharge des cartes */
+.card {
+    border: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Surcharge des formulaires */
+.form-control:focus {
+    border-color: var(--bs-primary);
+    box-shadow: 0 0 0 0.25rem rgba(0, 157, 61, 0.25);
+}
+
+/* Surcharge des alertes */
+.alert-primary {
+    background-color: rgba(0, 157, 61, 0.1);
+    border-color: var(--bs-primary);
+    color: var(--bs-primary);
+}
+
+/* Surcharge des badges */
+.badge-primary {
+    background-color: var(--bs-primary);
+}
+
+/* Surcharge des liens */
+a {
+    color: var(--bs-primary);
+}
+
+a:hover {
+    color: #008533;
+}
+
+/* Surcharge des tableaux */
+.table thead th {
+    background-color: var(--bs-primary);
+    color: white;
+}
+
+/* Surcharge des modales */
+.modal-header {
+    background-color: var(--bs-primary);
+    color: white;
+}
+
+.modal-header .btn-close {
+    color: white;
+}
+
+/* Surcharge des tooltips */
+.tooltip-inner {
+    background-color: var(--bs-primary);
+}
+
+/* Surcharge des popovers */
+.popover-header {
+    background-color: var(--bs-primary);
+    color: white;
+}
+
+/* Surcharge des paginations */
+.page-link {
+    color: var(--bs-primary);
+}
+
+.page-item.active .page-link {
+    background-color: var(--bs-primary);
+    border-color: var(--bs-primary);
+}
+
+/* Surcharge des listes groupées */
+.list-group-item.active {
+    background-color: var(--bs-primary);
+    border-color: var(--bs-primary);
+} 

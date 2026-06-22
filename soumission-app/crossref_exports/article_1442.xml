@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<doi_batch xmlns="http://www.crossref.org/schema/5.4.0" version="5.4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.crossref.org/schema/5.4.0 https://www.crossref.org/schemas/crossref5.4.0.xsd">
+  <head>
+    <doi_batch_id>congoafrique_1442_20250818160412_f7116cc2</doi_batch_id>
+    <timestamp>1755525852748</timestamp>
+    <depositor>
+      <depositor_name>Congo-Afrique</depositor_name>
+      <email_address>luyeyejosue@gmail.com</email_address>
+    </depositor>
+    <registrant>Congo-Afrique</registrant>
+  </head>
+  <body>
+    <journal>
+      <journal_metadata>
+        <full_title>Congo-Afrique</full_title>
+        <abbrev_title>CA</abbrev_title>
+      </journal_metadata>
+      <journal_issue>
+        <publication_date media_type="online">
+          <year>2025</year>
+        </publication_date>
+        <journal_volume>
+          <volume>60</volume>
+        </journal_volume>
+        <issue>550</issue>
+      </journal_issue>
+      <journal_article publication_type="full_text">
+        <titles>
+          <title>Transformation économique en Afrique centrale: étude de cas du Congo (2025-08-18 16:04)</title>
+        </titles>
+        <contributors>
+          <person_name contributor_role="author" sequence="first">
+            <given_name>Israël</given_name>
+            <surname>Mavu</surname>
+          </person_name>
+        </contributors>
+        <publication_date media_type="online">
+          <year>2025</year>
+        </publication_date>
+        <pages>
+          <first_page>101</first_page>
+          <last_page>120</last_page>
+        </pages>
+        <doi_data>
+          <doi>10.64065/congo-afrique.2025.60.550.1442</doi>
+          <resource>https://congoafrique.cd/article/1442</resource>
+        </doi_data>
+      </journal_article>
+    </journal>
+  </body>
+</doi_batch>

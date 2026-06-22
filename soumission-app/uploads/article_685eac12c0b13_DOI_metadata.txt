@@ -1,0 +1,12 @@
+=== MÉTADONNÉES DOI ===
+
+DOI: 10.64065/congoafrique.2025.717
+Date_ajout: 2025-06-27 16:35:00
+URL_Crossref: https://doi.org/10.64065/congoafrique.2025.717
+Fichier_original: article_685eac12c0b13.pdf
+Note: Ce fichier contient les métadonnées du DOI ajouté au PDF
+
+=== INSTRUCTIONS ===
+1. Le DOI a été ajouté au nom du fichier PDF
+2. Vous pouvez vérifier le DOI sur: https://doi.org/10.64065/congoafrique.2025.717
+3. Le fichier PDF original est conservé

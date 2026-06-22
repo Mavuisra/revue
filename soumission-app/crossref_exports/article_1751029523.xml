@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<doi_batch xmlns="http://www.crossref.org/schema/4.4.2" version="4.4.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1" xsi:schemaLocation="http://www.crossref.org/schema/4.4.2 http://www.crossref.org/schema/deposit/crossref4.4.2.xsd">
+  <head>
+    <doi_batch_id>congoafrique_1751029523_20250627150523</doi_batch_id>
+    <timestamp>20250627150523000</timestamp>
+    <depositor>
+      <depositor_name>luyeyejosue@gmail.com/cspe</depositor_name>
+      <email_address>luyeyejosue@gmail.com</email_address>
+    </depositor>
+    <registrant>WEB-FORM</registrant>
+  </head>
+  <body xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1">
+    <journal xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1">
+      <journal_metadata>
+        <full_title>Congo-Afrique</full_title>
+        <abbrev_title>CA</abbrev_title>
+        <doi_data>
+          <doi>10.64065/congoafrique.2025.997</doi>
+          <resource>https://congoafrique.cd/article/233</resource>
+        </doi_data>
+      </journal_metadata>
+      <journal_issue>
+        <publication_date media_type="print">
+          <month>06</month>
+          <day>27</day>
+          <year>2025</year>
+        </publication_date>
+        <publication_date media_type="online">
+          <month>06</month>
+          <day>27</day>
+          <year>2025</year>
+        </publication_date>
+        <journal_volume>
+          <volume>1</volume>
+        </journal_volume>
+        <issue>1</issue>
+      </journal_issue>
+      <!-- ============== -->
+      <journal_article xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1" publication_type="full_text" xml:lang="fr">
+        <titles>
+          <title>POURQUOI LES DIFFERENTS PROJETS DE DEVELOPPEMENT PRODUISENT-ILS DES RESULTATS MITIGES EN RD CONGO ?</title>
+        </titles>
+        <contributors>
+          <organization sequence="first" contributor_role="author">universite de kinshasa</organization>
+          <person_name sequence="first" contributor_role="author">
+            <given_name>sarah</given_name>
+            <surname>Isaka</surname>
+            <affiliations>
+              <institution>
+                <institution_name>universite de kinshasa</institution_name>
+              </institution>
+            </affiliations>
+          </person_name>
+        </contributors>
+        <jats:abstract xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1" xml:lang="fr">
+          <jats:p>POURQUOI LES DIFFERENTS PROJETS DE DEVELOPPEMENT PRODUISENT-ILS DES RESULTATS MITIGES EN RD CONGO ?POURQUOI LES DIFFERENTS PROJETS DE DEVELOPPEMENT PRODUISENT-ILS DES RESULTATS MITIGES EN RD CONGO ?POURQUOI LES DIFFERENTS PROJETS DE DEVELOPPEMENT PRODUISENT-ILS DES RESULTATS MITIGES EN RD CONGO ?</jats:p>
+        </jats:abstract>
+        <jats:kwd-group xmlns:jats="http://www.ncbi.nlm.nih.gov/JATS1" xml:lang="fr">
+          <jats:kwd>POURQUOI</jats:kwd>
+          <jats:kwd>LES DIFFERENTS</jats:kwd>
+          <jats:kwd>PROJETS</jats:kwd>
+        </jats:kwd-group>
+        <publication_date media_type="print">
+          <month>06</month>
+          <day>27</day>
+          <year>2025</year>
+        </publication_date>
+        <publication_date media_type="online">
+          <month>06</month>
+          <day>27</day>
+          <year>2025</year>
+        </publication_date>
+        <pages>
+          <first_page>3</first_page>
+          <last_page>8</last_page>
+        </pages>
+        <doi_data>
+          <doi>10.64065/congoafrique.2025.997001</doi>
+          <resource>https://congoafrique.cd/article/233</resource>
+        </doi_data>
+      </journal_article>
+    </journal>
+  </body>
+</doi_batch>

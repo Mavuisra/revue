@@ -1,0 +1,403 @@
+╔═══════════════════════════════════════════════════════════════════╗
+║                                                                   ║
+║   📦 LISTE COMPLÈTE DES FICHIERS À DÉPLOYER                      ║
+║                                                                   ║
+║   Guide de déploiement pour le système de sécurité               ║
+║                                                                   ║
+╚═══════════════════════════════════════════════════════════════════╝
+
+
+═══════════════════════════════════════════════════════════════════
+📋 RÉSUMÉ RAPIDE
+═══════════════════════════════════════════════════════════════════
+
+✅ FICHIERS CRITIQUES (OBLIGATOIRES): 5 fichiers
+✅ FICHIERS DE CONFIGURATION: 2 fichiers
+✅ FICHIERS JAVASCRIPT: 1 fichier
+✅ FICHIERS ADMIN: 3 fichiers
+✅ FICHIERS DE DOCUMENTATION: 5 fichiers (optionnels mais recommandés)
+
+TOTAL: 16 fichiers à déployer
+
+
+═══════════════════════════════════════════════════════════════════
+🔴 FICHIERS CRITIQUES (OBLIGATOIRES - À DÉPLOYER EN PRIORITÉ)
+═══════════════════════════════════════════════════════════════════
+
+Ces fichiers sont ESSENTIELS pour que le système fonctionne:
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 1. includes/security_helpers.php                               │
+│    → Fonctions de sécurité réutilisables                        │
+│    📍 Chemin: includes/security_helpers.php                     │
+│    ✅ OBLIGATOIRE                                               │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 2. config/security_config.php                                 │
+│    → Configuration centralisée de la sécurité                  │
+│    📍 Chemin: config/security_config.php                       │
+│    ✅ OBLIGATOIRE                                               │
+│    ⚠️  À CONFIGURER avant mise en ligne                         │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 3. callback.php                                                 │
+│    → Callback FlexPay sécurisé                                  │
+│    📍 Chemin: callback.php (racine)                             │
+│    ✅ OBLIGATOIRE                                               │
+│    ⚠️  REMPLACE l'ancien callback.php                           │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 4. api/pay.php                                                  │
+│    → API de paiement sécurisée                                  │
+│    📍 Chemin: api/pay.php                                       │
+│    ✅ OBLIGATOIRE                                               │
+│    ⚠️  REMPLACE l'ancien api/pay.php                            │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 5. js/security.js                                               │
+│    → Gestion CSRF côté client                                   │
+│    📍 Chemin: js/security.js                                    │
+│    ✅ OBLIGATOIRE                                               │
+└─────────────────────────────────────────────────────────────────┘
+
+
+═══════════════════════════════════════════════════════════════════
+🟡 FICHIERS ADMINISTRATION (RECOMMANDÉS)
+═══════════════════════════════════════════════════════════════════
+
+Ces fichiers facilitent la gestion et le monitoring:
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 1. admin/install_security_system.php                            │
+│    → Script d'installation et vérification                      │
+│    📍 Chemin: admin/install_security_system.php                 │
+│    ✅ RECOMMANDÉ                                                │
+│    💡 Accès: https://congoafrique.cd/admin/install_security... │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 2. admin/verifier_securite.php                                  │
+│    → Vérification rapide de la sécurité                         │
+│    📍 Chemin: admin/verifier_securite.php                       │
+│    ✅ RECOMMANDÉ                                                │
+│    💡 Accès: https://congoafrique.cd/admin/verifier_securite... │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 3. admin/analyser_ips_flexpay.php                               │
+│    → Analyse automatique des IPs FlexPay                        │
+│    📍 Chemin: admin/analyser_ips_flexpay.php                     │
+│    ✅ RECOMMANDÉ                                                │
+│    💡 Accès: https://congoafrique.cd/admin/analyser_ips_flex... │
+└─────────────────────────────────────────────────────────────────┘
+
+
+═══════════════════════════════════════════════════════════════════
+🟢 FICHIERS DE DOCUMENTATION (OPTIONNELS)
+═══════════════════════════════════════════════════════════════════
+
+Ces fichiers sont utiles mais pas obligatoires pour le fonctionnement:
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 1. SECURITE_PAIEMENTS_README.md                                  │
+│    → Documentation complète du système                          │
+│    📍 Chemin: SECURITE_PAIEMENTS_README.md (racine)             │
+│    📖 OPTIONNEL mais très utile                                 │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 2. IDENTIFIER_IPS_FLEXPAY.md                                    │
+│    → Guide pour identifier les IPs FlexPay                      │
+│    📍 Chemin: IDENTIFIER_IPS_FLEXPAY.md (racine)               │
+│    📖 OPTIONNEL mais utile                                      │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 3. INSTALLATION_COMPLETE.txt                                    │
+│    → Guide d'installation détaillé                              │
+│    📍 Chemin: INSTALLATION_COMPLETE.txt (racine)                │
+│    📖 OPTIONNEL                                                 │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 4. A_LIRE_MAINTENANT.txt                                        │
+│    → Résumé rapide                                              │
+│    📍 Chemin: A_LIRE_MAINTENANT.txt (racine)                    │
+│    📖 OPTIONNEL                                                 │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 5. MODE_TEMPORAIRE_ACTIVE.txt                                    │
+│    → Explication du mode temporaire                             │
+│    📍 Chemin: MODE_TEMPORAIRE_ACTIVE.txt (racine)               │
+│    📖 OPTIONNEL                                                 │
+└─────────────────────────────────────────────────────────────────┘
+
+
+═══════════════════════════════════════════════════════════════════
+📁 STRUCTURE DES DOSSIERS À CRÉER/VÉRIFIER
+═══════════════════════════════════════════════════════════════════
+
+Assurez-vous que ces dossiers existent sur le serveur:
+
+✅ includes/          (déjà existe normalement)
+✅ config/            (déjà existe normalement)
+✅ js/                (déjà existe normalement)
+✅ admin/             (déjà existe normalement)
+✅ logs/              (À CRÉER si n'existe pas)
+
+
+═══════════════════════════════════════════════════════════════════
+📦 PLAN DE DÉPLOIEMENT ÉTAPE PAR ÉTAPE
+═══════════════════════════════════════════════════════════════════
+
+ÉTAPE 1: Sauvegarder les fichiers existants
+─────────────────────────────────────────────────────────────────
+⚠️  IMPORTANT: Sauvegardez d'abord les fichiers existants!
+
+Sur le serveur, renommez (ou sauvegardez):
+- callback.php → callback.php.old
+- api/pay.php → api/pay.php.old
+
+(Note: Les fichiers .backup sont déjà créés localement)
+
+
+ÉTAPE 2: Déployer les fichiers critiques (5 fichiers)
+─────────────────────────────────────────────────────────────────
+📤 UPLOADER ces fichiers:
+
+1. includes/security_helpers.php
+2. config/security_config.php
+3. callback.php
+4. api/pay.php
+5. js/security.js
+
+
+ÉTAPE 3: Créer le dossier logs
+─────────────────────────────────────────────────────────────────
+📁 CRÉER le dossier logs/ à la racine:
+
+mkdir logs/
+chmod 755 logs/
+
+📄 CRÉER le fichier .htaccess dans logs/:
+
+echo "Order deny,allow" > logs/.htaccess
+echo "Deny from all" >> logs/.htaccess
+
+
+ÉTAPE 4: Déployer les fichiers admin (3 fichiers)
+─────────────────────────────────────────────────────────────────
+📤 UPLOADER ces fichiers:
+
+1. admin/install_security_system.php
+2. admin/verifier_securite.php
+3. admin/analyser_ips_flexpay.php
+
+
+ÉTAPE 5: Déployer la documentation (optionnel)
+─────────────────────────────────────────────────────────────────
+📤 UPLOADER ces fichiers (optionnel):
+
+1. SECURITE_PAIEMENTS_README.md
+2. IDENTIFIER_IPS_FLEXPAY.md
+3. INSTALLATION_COMPLETE.txt
+4. A_LIRE_MAINTENANT.txt
+5. MODE_TEMPORAIRE_ACTIVE.txt
+
+
+ÉTAPE 6: Configurer
+─────────────────────────────────────────────────────────────────
+⚙️  ÉDITER config/security_config.php:
+
+- Vérifier SECURITY_DEV_MODE = false
+- Vérifier LOG_ALL_CALLBACK_IPS = true
+- Vérifier FLEXPAY_VERIFICATION_MODE = 'signature'
+
+
+ÉTAPE 7: Vérifier
+─────────────────────────────────────────────────────────────────
+✅ ACCÉDER à: admin/verifier_securite.php
+
+Vérifier que toutes les étapes sont ✅
+
+
+═══════════════════════════════════════════════════════════════════
+📋 CHECKLIST DE DÉPLOIEMENT
+═══════════════════════════════════════════════════════════════════
+
+AVANT LE DÉPLOIEMENT:
+─────────────────────────────────────────────────────────────────
+[ ] Sauvegarder callback.php existant
+[ ] Sauvegarder api/pay.php existant
+[ ] Sauvegarder la base de données
+[ ] Vérifier les variables .env (FLEXPAY_MERCHANT_ID, FLEXPAY_TOKEN)
+
+FICHIERS CRITIQUES:
+─────────────────────────────────────────────────────────────────
+[ ] includes/security_helpers.php
+[ ] config/security_config.php
+[ ] callback.php
+[ ] api/pay.php
+[ ] js/security.js
+
+DOSSIERS:
+─────────────────────────────────────────────────────────────────
+[ ] Créer logs/ (si n'existe pas)
+[ ] Créer logs/.htaccess
+[ ] Vérifier permissions logs/ (755)
+
+FICHIERS ADMIN:
+─────────────────────────────────────────────────────────────────
+[ ] admin/install_security_system.php
+[ ] admin/verifier_securite.php
+[ ] admin/analyser_ips_flexpay.php
+
+CONFIGURATION:
+─────────────────────────────────────────────────────────────────
+[ ] Éditer config/security_config.php
+[ ] Vérifier SECURITY_DEV_MODE = false
+[ ] Vérifier variables .env
+
+VÉRIFICATION:
+─────────────────────────────────────────────────────────────────
+[ ] Accéder à admin/verifier_securite.php
+[ ] Vérifier que tout est ✅
+[ ] Faire un paiement test
+[ ] Vérifier les logs
+
+
+═══════════════════════════════════════════════════════════════════
+🔧 COMMANDES FTP/SFTP UTILES
+═══════════════════════════════════════════════════════════════════
+
+Si vous utilisez FTP/SFTP:
+
+# Se connecter
+sftp user@congoafrique.cd
+
+# Créer le dossier logs
+mkdir logs
+chmod 755 logs
+
+# Uploader les fichiers critiques
+put includes/security_helpers.php includes/security_helpers.php
+put config/security_config.php config/security_config.php
+put callback.php callback.php
+put api/pay.php api/pay.php
+put js/security.js js/security.js
+
+# Uploader les fichiers admin
+put admin/install_security_system.php admin/install_security_system.php
+put admin/verifier_securite.php admin/verifier_securite.php
+put admin/analyser_ips_flexpay.php admin/analyser_ips_flexpay.php
+
+
+═══════════════════════════════════════════════════════════════════
+📊 RÉCAPITULATIF PAR DOSSIER
+═══════════════════════════════════════════════════════════════════
+
+📁 RACINE (/)
+─────────────────────────────────────────────────────────────────
+✅ callback.php (REMPLACE l'ancien)
+📖 SECURITE_PAIEMENTS_README.md (optionnel)
+📖 IDENTIFIER_IPS_FLEXPAY.md (optionnel)
+📖 INSTALLATION_COMPLETE.txt (optionnel)
+📖 A_LIRE_MAINTENANT.txt (optionnel)
+📖 MODE_TEMPORAIRE_ACTIVE.txt (optionnel)
+
+📁 includes/
+─────────────────────────────────────────────────────────────────
+✅ security_helpers.php (NOUVEAU)
+
+📁 config/
+─────────────────────────────────────────────────────────────────
+✅ security_config.php (NOUVEAU)
+
+📁 api/
+─────────────────────────────────────────────────────────────────
+✅ pay.php (REMPLACE l'ancien)
+
+📁 js/
+─────────────────────────────────────────────────────────────────
+✅ security.js (NOUVEAU)
+
+📁 admin/
+─────────────────────────────────────────────────────────────────
+✅ install_security_system.php (NOUVEAU)
+✅ verifier_securite.php (NOUVEAU)
+✅ analyser_ips_flexpay.php (NOUVEAU)
+
+📁 logs/ (À CRÉER)
+─────────────────────────────────────────────────────────────────
+📄 .htaccess (À CRÉER pour protéger les logs)
+
+
+═══════════════════════════════════════════════════════════════════
+⚠️  FICHIERS À NE PAS DÉPLOYER
+═══════════════════════════════════════════════════════════════════
+
+Ces fichiers sont des sauvegardes locales, NE PAS les uploader:
+
+❌ callback.php.backup (sauvegarde locale)
+❌ api/pay.php.backup (sauvegarde locale)
+❌ FICHIERS_A_DEPLOYER.txt (ce fichier - guide local uniquement)
+
+
+═══════════════════════════════════════════════════════════════════
+✅ RÉSUMÉ FINAL
+═══════════════════════════════════════════════════════════════════
+
+FICHIERS OBLIGATOIRES: 5 fichiers
+─────────────────────────────────────────────────────────────────
+1. includes/security_helpers.php
+2. config/security_config.php
+3. callback.php
+4. api/pay.php
+5. js/security.js
+
+FICHIERS RECOMMANDÉS: 3 fichiers
+─────────────────────────────────────────────────────────────────
+1. admin/install_security_system.php
+2. admin/verifier_securite.php
+3. admin/analyser_ips_flexpay.php
+
+DOCUMENTATION: 5 fichiers (optionnels)
+─────────────────────────────────────────────────────────────────
+1. SECURITE_PAIEMENTS_README.md
+2. IDENTIFIER_IPS_FLEXPAY.md
+3. INSTALLATION_COMPLETE.txt
+4. A_LIRE_MAINTENANT.txt
+5. MODE_TEMPORAIRE_ACTIVE.txt
+
+TOTAL: 13 fichiers (8 obligatoires + 5 optionnels)
+
+
+═══════════════════════════════════════════════════════════════════
+🎯 ORDRE DE PRIORITÉ
+═══════════════════════════════════════════════════════════════════
+
+1. 🔴 CRITIQUE: Les 5 fichiers obligatoires
+2. 🟡 IMPORTANT: Les 3 fichiers admin
+3. 🟢 UTILE: La documentation (optionnel)
+
+
+╔═══════════════════════════════════════════════════════════════════╗
+║                                                                   ║
+║   ✅ Vous avez maintenant la liste complète !                    ║
+║                                                                   ║
+║   Commencez par les fichiers CRITIQUES, puis les ADMIN,           ║
+║   et enfin la documentation si vous le souhaitez.                ║
+║                                                                   ║
+╚═══════════════════════════════════════════════════════════════════╝
+
+
+
+
+
+
+

@@ -1,0 +1,12 @@
+=== MÉTADONNÉES DOI ===
+
+DOI: 10.64065/congoafrique.2025.426
+Date_ajout: 2025-06-27 16:29:02
+URL_Crossref: https://doi.org/10.64065/congoafrique.2025.426
+Fichier_original: article_685eaaad33b16.pdf
+Note: Ce fichier contient les métadonnées du DOI ajouté au PDF
+
+=== INSTRUCTIONS ===
+1. Le DOI a été ajouté au nom du fichier PDF
+2. Vous pouvez vérifier le DOI sur: https://doi.org/10.64065/congoafrique.2025.426
+3. Le fichier PDF original est conservé
